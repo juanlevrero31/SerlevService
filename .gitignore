@@ -1,0 +1,15 @@
+# Carpetas de compilación
+bin/
+obj/
+
+# Base de datos (Contiene datos de clientes)
+serlev_db.db
+serlev_db.sqbpro
+
+# Archivos viejos de texto
+Ordenes.txt
+
+# Archivos de usuario de VS Code
+.vs/
+.vscode/
+SerlevService.csproj.user

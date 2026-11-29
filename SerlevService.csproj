@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Icono del archivo .exe en el explorador de Windows -->
+    <ApplicationIcon>Resources\SERLEV.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Incrustamos la imagen del logo y el ícono dentro del ejecutable -->
+    <EmbeddedResource Include="Resources\SERLEV.png" />
+    <EmbeddedResource Include="Resources\SERLEV.ico" />
+    
+    <!-- AGREGA ESTA LÍNEA PARA COPIAR LA BASE DE DATOS -->
+    <None Update="serlev_db.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- PAQUETE DE SQLITE -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+  </ItemGroup>
+
+</Project>
